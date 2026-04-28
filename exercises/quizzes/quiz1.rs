@@ -12,6 +12,11 @@
 // the quantity bought.
 // fn calculate_price_of_apples(???) -> ??? { ??? }
 
+fn calculate_price_of_apples(quant: u64) -> u64 {
+  let price = if quant < 41 {2} else {1};
+  price * quant
+}
+
 fn main() {
     // You can optionally experiment here.
 }
